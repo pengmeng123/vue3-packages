@@ -1,0 +1,33 @@
+{
+  "name": "@pengmeng/flutter-bridge",
+  "version": "1.0.0",
+  "description": "H5 与 Flutter 交互桥接库",
+  "main": "lib/index.js",
+  "module": "es/index.js",
+  "types": "es/index.d.ts",
+  "license": "UNLICENSED",
+  "sideEffects": false,
+  "scripts": {
+    "clean": "rimraf lib es",
+    "build:cjs": "tsc --module commonjs --outDir lib",
+    "build:esm": "tsc --module ESNext --outDir es",
+    "build": "npm run clean && npm run build:cjs && npm run build:esm"
+  },
+  "files": [
+    "lib",
+    "es"
+  ],
+  "devDependencies": {
+    "rimraf": "^5.0.5",
+    "typescript": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pengmeng123/my-packages.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  }
+}
+

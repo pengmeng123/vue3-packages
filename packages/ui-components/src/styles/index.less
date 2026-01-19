@@ -1,0 +1,48 @@
+// ============================================
+// UI Components 全局样式 - Vue 3 版本
+// ============================================
+
+@import "./vars.less";
+
+// 全局重置
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+// 通用过渡效果 - Vue 3 Transition
+.p-fade-enter-active,
+.p-fade-leave-active {
+  transition: opacity @animation-duration-base @ease-base-out;
+}
+
+.p-fade-enter-from,
+.p-fade-leave-to {
+  opacity: 0;
+}
+
+// 滑动过渡
+.p-slide-up-enter-active,
+.p-slide-up-leave-active {
+  transition: all @animation-duration-base @ease-base-out;
+}
+
+.p-slide-up-enter-from,
+.p-slide-up-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+// 缩放过渡
+.p-zoom-enter-active,
+.p-zoom-leave-active {
+  transition: all @animation-duration-base @ease-base-out;
+}
+
+.p-zoom-enter-from,
+.p-zoom-leave-to {
+  opacity: 0;
+  transform: scale(0.95);
+}
+

@@ -1,0 +1,11 @@
+{
+  "version": "independent",
+  "packages": ["packages/*"],
+  "ignoreChanges": ["**/__tests__/**", "**/*.md"],
+  "command": {
+    "publish": {
+      "registry": "https://registry.npmjs.org"
+    }
+  }
+}
+
